@@ -24,6 +24,4 @@
       <rect x="45" y="125" width="190" height="82" rx="14"/><rect x="275" y="125" width="190" height="82" rx="14"/>
       <rect x="505" y="125" width="190" height="82" rx="14"/><rect x="735" y="125" width="220" height="82" rx="14"/>
     </g>
-    <g fill="#f4f7ff" font-size="23" font-weight="bold"><text x="140" y="174">Python</text><text x="370" y="174">Vibe Coding</text><text x="600" y="174">AI Exploration</text><text x="845" y="174">Git &amp; GitHub</text></g>
-    </g>
 </svg>
